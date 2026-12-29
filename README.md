@@ -1,2 +1,2 @@
-# Sudev_Bhavya_Wedding
-Our union
+# Sudev-Bhavya_Wedding
+2 souls embarking on their beautiful journey together
